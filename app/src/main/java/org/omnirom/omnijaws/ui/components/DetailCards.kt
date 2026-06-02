@@ -54,7 +54,7 @@ import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
-import com.android.internal.util.matrixx.OmniJawsClient
+import com.android.internal.util.euclid.OmniJawsClient
 import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
