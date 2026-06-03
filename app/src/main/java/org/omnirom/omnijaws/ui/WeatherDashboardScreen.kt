@@ -68,7 +68,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
-import com.android.internal.util.matrixx.OmniJawsClient
+import com.android.internal.util.euclid.OmniJawsClient
 import kotlinx.coroutines.launch
 import org.omnirom.omnijaws.ui.components.DailyForecastCard
 import org.omnirom.omnijaws.ui.components.DetailCardsGrid
